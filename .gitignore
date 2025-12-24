@@ -1,0 +1,14 @@
+# Node.js dependencies
+node_modules/
+
+# Release archives
+v0.10.0.zip
+
+# Extracted release folder
+bitmagnet-0.10.0/
+
+# Optional: logs & temp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
